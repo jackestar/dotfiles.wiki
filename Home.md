@@ -2,5 +2,5 @@
 
 ## SDDM
 
-https://github.com/user-attachments/assets/0a805226-6917-4eab-b6a0-bd73d3527774
+https://github.com/user-attachments/assets/9487b6ab-4f17-4b67-8257-f2903ed05a44
 
